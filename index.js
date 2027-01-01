@@ -853,7 +853,6 @@ var client = new Client10({
   intents: [
     GatewayIntentBits.Guilds,
     GatewayIntentBits.GuildMessages,
-    GatewayIntentBits.GuildMembers,
     GatewayIntentBits.DirectMessages
   ]
 });
